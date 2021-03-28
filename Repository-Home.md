@@ -12,3 +12,14 @@ The data set was used to arrive at a recommendation which has generated an annua
 ### Folder: KaggleCord-19Challenge
 ### Description:
 With the onset of the global pandemic, a challenge to parse literature from the fields of Biotechnology, Medicine and Public health was announced on Kaggle. It was remarked that with the rapid developments in the three areas around the COVID-19 virus, researchers and policy makers were finding it difficult to keep abreast of all the new findings and summarising them. The ask was to develop Natural Language Processing based techniques to deal with the corpus of scientific literature and generate actionable insights. With this in mind, I put together a framework of literature review based on lemmatisation and agglomerative clustering to arrive at knowledge maps that enable researchers to identify promising articles visually. The notebooks contain the cluster maps and detail the methodology used.
+There are two notebooks that address different aspects of the pandemic:
+1. What is known about transmission, incubation and environmental stability of the virus?
+2. What is know about the risk factors and populations at risk?
+
+## Kaggle Sales Prediction
+### Folder: KaggleSalesPrediction
+### Description: 
+This code repository is in response to the Kaggle Challenge of predicting future sales for a chain of department stores. The sales data is available for three years, daily, across all the store outlets and for all products sold. This makes the task of predicting the sales given a product and a store particularly challenging. We developed our models in two parts:
+1. We used an LSTM to handle the time series aspect of the data, using the LSTM to predict the sales in January (the target month) given the sales in October, November and December.
+2. We then used an ensemble voting model which took as input the prediction from the LSTM and corrected it using other engineered features like category of the item, price of the item, average monthly sales of the shop etc.
+The code was developed in Google Colab and we built a pipeline to submit our predictions from Colab. This project is a work in progress and w continue to enhance the model.
