@@ -34,7 +34,7 @@ I used Spacy to:
 1. Perform Named Entity Recognition and Sentiment Analysis on news feed related to a person
 2. Event extraction by clustering of vector embeddings of headlines to extract events related to the person.
 3. As a final output a timeline of event was presented to the user given the name of the person.
-A challenge to overcome was that a lot of the headlines were simply clic baits and conveyed no information about the individual, 
+A challenge to overcome was that a lot of the headlines were simply click baits and conveyed no information about the individual, 
 4. I have developed a sample click-bait detector using a fully connected neural network that is trained on a data set that I collated myself. 
 The detector can detect click baits with an F1 score of 83%.
 
