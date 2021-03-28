@@ -31,10 +31,12 @@ The code was developed in Google Colab and we built a pipeline to submit our pre
 I was part of a team of developers competing in a Hackathon where we had to put together an application that use NLP techniques to generate meaningful leads on individuals for the Asset Management Business. 
 ### Outcome:
 I used Spacy to:
-a. Perform Named Entity Recognition and Sentiment Analysis on news feed related to a person
-b. Event extraction by clustering of vector embeddings of headlines to extract events related to the person.
-As a final output a timeline of event was presented to the user given the name of the person.
-A challenge to overcome was that a lot of the headlines were simply clic baits and conveyed no information about the individual, I have developed a sample click-bait detector using a fully connected neural network that is trained on a data set that I collated myself. The detector can detect click baits with an F1 score of 83%.
+1. Perform Named Entity Recognition and Sentiment Analysis on news feed related to a person
+2. Event extraction by clustering of vector embeddings of headlines to extract events related to the person.
+3. As a final output a timeline of event was presented to the user given the name of the person.
+A challenge to overcome was that a lot of the headlines were simply clic baits and conveyed no information about the individual, 
+4. I have developed a sample click-bait detector using a fully connected neural network that is trained on a data set that I collated myself. 
+The detector can detect click baits with an F1 score of 83%.
 
 ## Time Series Analysis of Stock Prices
 ### Folder: TimeseriesAnalysisofStocks
