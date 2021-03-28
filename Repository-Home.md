@@ -12,6 +12,7 @@ The data set was used to arrive at a recommendation which has generated an annua
 ### Folder: KaggleCord-19Challenge
 ### Description:
 With the onset of the global pandemic, a challenge to parse literature from the fields of Biotechnology, Medicine and Public health was announced on Kaggle. It was remarked that with the rapid developments in the three areas around the COVID-19 virus, researchers and policy makers were finding it difficult to keep abreast of all the new findings and summarising them. The ask was to develop Natural Language Processing based techniques to deal with the corpus of scientific literature and generate actionable insights. With this in mind, I put together a framework of literature review based on lemmatisation and agglomerative clustering to arrive at knowledge maps that enable researchers to identify promising articles visually. The notebooks contain the cluster maps and detail the methodology used.
+### Outcome:
 There are two notebooks that address different aspects of the pandemic:
 1. What is known about transmission, incubation and environmental stability of the virus?
 2. What is know about the risk factors and populations at risk?
