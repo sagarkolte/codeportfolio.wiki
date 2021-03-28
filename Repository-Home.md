@@ -1,0 +1,14 @@
+# Introduction
+This repository is a collection of code projects that I took up in my personal time, outside of my professional role as a data scientist in my organisation. Majority of this code is in the form of Jypyter Notebooks, although this is not representative of the code I write within my firm. This page gives a brief summary about each of the projects in this repository. The repository has been organised such that each project has a separate folder and I will refer to the folder names in the descriptions below.
+
+## Company Financials and Ratios
+### Folder: CompanyFinancialsandRatios
+### Description:
+I am presently studying the subject of Security Analysis from the book with the same title by Graham and Dodd. The analysis of a business to determine whether it is fit to serve as a safe and lucrative instrument for investing money in involves a detailed study of its financial health. The first step to this analysis is a list of key financial indicators called 'Financial Ratios'. These ratios are published in the public domain by various websites. With the intention of studying the financial ratios of a large number of companies listed in national indices, I undertook the project of collating a dataset of companies listed in the National Stock Exchange and their financial ratios. This involved parsing webpages for data and recording it in a data frame while still respecting the resources of the server on which the information is hosted. This was achieved with the code contained in the repository. The code was hosted on a server and it ran for a period of 15 days by the end of which the required data set was produced.
+### Outcome:
+The data set was used to arrive at a recommendation which has generated an annual return of 16%. Beating the benchmark by 5%.
+
+## Kaggle Cord-19 Challenge
+### Folder: KaggleCord-19Challenge
+### Description:
+With the onset of the global pandemic, a challenge to parse literature from the fields of Biotechnology, Medicine and Public health was announced on Kaggle. It was remarked that with the rapid developments in the three areas around the COVID-19 virus, researchers and policy makers were finding it difficult to keep abreast of all the new findings and summarising them. The ask was to develop Natural Language Processing based techniques to deal with the corpus of scientific literature and generate actionable insights. With this in mind, I put together a framework of literature review based on lemmatisation and agglomerative clustering to arrive at knowledge maps that enable researchers to identify promising articles visually. The notebooks contain the cluster maps and detail the methodology used.
