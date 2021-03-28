@@ -27,7 +27,9 @@ The code was developed in Google Colab and we built a pipeline to submit our pre
 ## Natural Language Processing for Prospecting and Lead Generation
 ### Folder: NLP
 ### Description:
-I was part of a team of developers competing in a Hackathon where we had to put together an application that use NLP techniques to generate meaningful leads on individuals for the Asset Management Business. I used Spacy to:
+I was part of a team of developers competing in a Hackathon where we had to put together an application that use NLP techniques to generate meaningful leads on individuals for the Asset Management Business. 
+### Outcome:
+I used Spacy to:
 a. Perform Named Entity Recognition and Sentiment Analysis on news feed related to a person
 b. Event extraction by clustering of vector embeddings of headlines to extract events related to the person.
 As a final output a timeline of event was presented to the user given the name of the person.
@@ -36,5 +38,25 @@ A challenge to overcome was that a lot of the headlines were simply clic baits a
 ## Time Series Analysis of Stock Prices
 ### Folder: TimeseriesAnalysisofStocks
 ### Description: 
-The central idea was to make build a portfolio of a single call and a single put option profitable. Given the option pay off diagram of such a portfolio, it is critical that we estimate when the graph of the stock price will exit a certain price band determined by the strike prices of the call and the put. The striking observation in this regard is that the average time it takes for the stock price to escape the band is equal to 3 to 4 days for most stocks, thus it is independent of the choice of the stock. However when we take into account the cost of the option or its mere availability, we see that the waiting time before the price escapes the band is too high. Thus this may not be a viable means of portfolio construction. However the scatter plots which indicate how much time the stock spent in a particular price bucket, is an interesting indicator of its intrinsic value. The scatter plots are included in the notebook.
+The central idea was to make build a portfolio of a single call and a single put option profitable. Given the option pay off diagram of such a portfolio, it is critical that we estimate when the graph of the stock price will exit a certain price band determined by the strike prices of the call and the put. 
+### Outcome:
+The striking observation in this regard is that the average time it takes for the stock price to escape the band is equal to 3 to 4 days for most stocks, thus it is independent of the choice of the stock. However when we take into account the cost of the option or its mere availability, we see that the waiting time before the price escapes the band is too high. Thus this may not be a viable means of portfolio construction. However the scatter plots which indicate how much time the stock spent in a particular price bucket, is an interesting indicator of its intrinsic value. The scatter plots are included in the notebook.
+
+## A database of snakes
+### Folder: SnakeDatabase
+### Description:
+My Kid is into snakes and loves reading about different species. I was getting tired of hearing facts about snakes all day long, so I decided to show him how we could tabulate all the information he was giving me. It turned out to be a winning solution. He was excited about the table  and I could learn the art of constructing datasets. We were collecting the snake's:
+1. length, 
+2. diet, 
+3. distribution, 
+4. toxicity, 
+5. type of venom
+6. Venom Yield
+7. Lethal Dose
+8. Genus
+9. Family
+10. A picture.
+### Outcome:
+I wrote a small python script which would run all these searches in google and return a dictionary with the information. We then entered that into an excel spreadsheet which is a part of this repository.
+
 
