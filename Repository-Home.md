@@ -33,3 +33,8 @@ b. Event extraction by clustering of vector embeddings of headlines to extract e
 As a final output a timeline of event was presented to the user given the name of the person.
 A challenge to overcome was that a lot of the headlines were simply clic baits and conveyed no information about the individual, I have developed a sample click-bait detector using a fully connected neural network that is trained on a data set that I collated myself. The detector can detect click baits with an F1 score of 83%.
 
+## Time Series Analysis of Stock Prices
+### Folder: TimeseriesAnalysisofStocks
+### Description: 
+The central idea was to make build a portfolio of a single call and a single put option profitable. Given the option pay off diagram of such a portfolio, it is critical that we estimate when the graph of the stock price will exit a certain price band determined by the strike prices of the call and the put. The striking observation in this regard is that the average time it takes for the stock price to escape the band is equal to 3 to 4 days for most stocks, thus it is independent of the choice of the stock. However when we take into account the cost of the option or its mere availability, we see that the waiting time before the price escapes the band is too high. Thus this may not be a viable means of portfolio construction. However the scatter plots which indicate how much time the stock spent in a particular price bucket, is an interesting indicator of its intrinsic value. The scatter plots are included in the notebook.
+
