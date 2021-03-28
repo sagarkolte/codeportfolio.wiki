@@ -23,3 +23,13 @@ This code repository is in response to the Kaggle Challenge of predicting future
 1. We used an LSTM to handle the time series aspect of the data, using the LSTM to predict the sales in January (the target month) given the sales in October, November and December.
 2. We then used an ensemble voting model which took as input the prediction from the LSTM and corrected it using other engineered features like category of the item, price of the item, average monthly sales of the shop etc.
 The code was developed in Google Colab and we built a pipeline to submit our predictions from Colab. This project is a work in progress and w continue to enhance the model.
+
+## Natural Language Processing for Prospecting and Lead Generation
+### Folder: NLP
+### Description:
+I was part of a team of developers competing in a Hackathon where we had to put together an application that use NLP techniques to generate meaningful leads on individuals for the Asset Management Business. I used Spacy to:
+a. Perform Named Entity Recognition and Sentiment Analysis on news feed related to a person
+b. Event extraction by clustering of vector embeddings of headlines to extract events related to the person.
+As a final output a timeline of event was presented to the user given the name of the person.
+A challenge to overcome was that a lot of the headlines were simply clic baits and conveyed no information about the individual, I have developed a sample click-bait detector using a fully connected neural network that is trained on a data set that I collated myself. The detector can detect click baits with an F1 score of 83%.
+
